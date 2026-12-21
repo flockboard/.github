@@ -13,7 +13,7 @@
   <a href="https://github.com/flockboard/flockboard"><b>Repo</b></a> ·
   <a href="https://flockboard.github.io/flockboard/"><b>Website</b></a> ·
   <a href="https://www.npmjs.com/package/flockboard"><b>npm</b></a> ·
-  <a href="https://flockboard.github.io/flockboard/replays/r_6yzquj.html"><b>Watch a real run</b></a>
+  <a href="https://flockboard.github.io/flockboard/replays/r_3xse1g.html"><b>Watch a real run</b></a>
 </p>
 
 ---
