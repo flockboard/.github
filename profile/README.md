@@ -13,7 +13,7 @@
   <a href="https://github.com/flockboard/flockboard"><b>Repo</b></a> ·
   <a href="https://flockboard.github.io/flockboard/"><b>Website</b></a> ·
   <a href="https://www.npmjs.com/package/flockboard"><b>npm</b></a> ·
-  <a href="https://flockboard.github.io/flockboard/replays/r_xgnwzs.html"><b>Watch a real run</b></a>
+  <a href="https://flockboard.github.io/flockboard/replays/r_6yzquj.html"><b>Watch a real run</b></a>
 </p>
 
 ---
@@ -34,6 +34,6 @@
 
 **Watch your agents cook:** `npx flockboard view`
 
-<p align="center"><img src="https://raw.githubusercontent.com/flockboard/flockboard/main/docs/assets/hero.gif" alt="The Flockboard viewer replaying a real 3-agent run" width="720"></p>
+<p align="center"><img src="https://raw.githubusercontent.com/flockboard/flockboard/main/docs/assets/hero.gif" alt="The Flockboard viewer replaying a real 4-agent PR review" width="720"></p>
 
 Apache-2.0 · built by [Aniruddha Chowdhury](https://github.com/abcSTARK) and Manoj Kumar Shivva
